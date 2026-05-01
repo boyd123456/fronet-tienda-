@@ -1,0 +1,345 @@
+<app-navbar></app-navbar>
+<app-header></app-header>
+
+<!-- ¿QUÉ HACE EL SISTEMA? -->
+<section id="servicios">
+  <div class="container">
+    <div class="text-center mb-4" data-aos="fade-up">
+      <h2 class="section-title">¿Qué puedes hacer con MarketOnline?</h2>
+      <p class="section-subtitle">
+        Gestiona tu negocio de manera eficiente desde una sola plataforma.
+      </p>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="card card-soft h-100">
+          <div class="card-body">
+            <div class="icon-circle mb-3">
+              <i class="fa-solid fa-box"></i>
+            </div>
+            <h5>Gestión de productos</h5>
+            <p class="small text-muted">
+              Administra tu catálogo, precios y stock en tiempo real.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card card-soft h-100">
+          <div class="card-body">
+            <div class="icon-circle mb-3">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </div>
+            <h5>Gestión de pedidos</h5>
+            <p class="small text-muted">
+              Registra, consulta y da seguimiento a cada pedido.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card card-soft h-100">
+          <div class="card-body">
+            <div class="icon-circle mb-3">
+              <i class="fa-solid fa-users"></i>
+            </div>
+            <h5>Gestión de clientes</h5>
+            <p class="small text-muted">
+              Mantén un historial completo de tus clientes y compras.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTOS DESTACADOS -->
+<section id="productos" class="bg-white">
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <div>
+        <h2 class="section-title">Productos destacados</h2>
+        <p class="section-subtitle mb-0">Los más vendidos en la tienda</p>
+      </div>
+      <a routerLink="/productos" class="btn btn-sm btn-main">
+        Ver catálogo <i class="fa-solid fa-arrow-right ms-1"></i>
+      </a>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="card card-soft product-card">
+          <img class="product-img"
+               src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4"
+               alt="Mesa">
+          <div class="card-body">
+            <h5>Mesa rústica</h5>
+            <p class="small text-muted">Madera maciza</p>
+            <span class="fw-semibold text-success">S/ 1,250.00</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card card-soft product-card">
+          <img class="product-img"
+               src="https://huk.pe/wp-content/uploads/2024/09/Estante-Modular-Decorativo-Ivett-Duna-01.jpg"
+               alt="Estantería">
+          <div class="card-body">
+            <h5>Estantería modular</h5>
+            <p class="small text-muted">Configuración flexible</p>
+            <span class="fw-semibold text-success">Desde S/ 890.00</span>
+          </div>
+        </div>
+      </div>
+
+
+      </div>
+      </div>
+</section>
+
+<!-- PEDIDOS  -->
+<section id="trabajos" class="section-works bg-crema">
+  <div class="container">
+
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-4" data-aos="fade-up">
+
+
+      <a class="btn btn-sm btn-main d-inline-flex align-items-center">
+        Ver más Productos <i class="fa-solid fa-arrow-right ms-1"></i>
+      </a>
+    </div>
+
+    <!-- chips filtro -->
+    <div class="filter-chips mb-3" id="workChips" data-aos="fade-up">
+      <div class="chip active" data-filter="all"><i class="fa-solid fa-border-all"></i> Todos</div>
+      <div class="chip" data-filter="cocinas"><i class="fa-solid fa-kitchen-set"></i> Cocinas</div>
+      <div class="chip" data-filter="closets"><i class="fa-solid fa-warehouse"></i> Closets</div>
+      <div class="chip" data-filter="muebles"><i class="fa-solid fa-couch"></i> Muebles</div>
+      <div class="chip" data-filter="restauracion"><i class="fa-solid fa-screwdriver-wrench"></i> Restauración</div>
+    </div>
+
+    <!-- grid -->
+    <div class="row g-3 works-grid" data-aos="fade-up">
+      <!-- Item 1 -->
+      <div class="col-6 col-lg-3 work-item" data-cat="muebles">
+        <button class="work-card" type="button" data-bs-toggle="modal" data-bs-target="#workModal"
+                data-img="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=1600&q=80"
+                data-title="Mesa de comedor"
+                data-desc="Madera maciza, acabado natural y estructura reforzada.">
+          <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=900&q=80" alt="Mesa de comedor">
+          <span class="work-overlay">
+                        <span class="work-tag">Muebles</span>
+                        <span class="work-title">Mesa de comedor</span>
+                        <span class="work-cta"><i class="fa-solid fa-magnifying-glass-plus"></i> Ver</span>
+                    </span>
+        </button>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="col-6 col-lg-3 work-item" data-cat="cocinas">
+        <button class="work-card" type="button" data-bs-toggle="modal" data-bs-target="#workModal"
+                data-img="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1600&q=80"
+                data-title="Cocina integral"
+                data-desc="Distribución eficiente, herrajes premium y acabados modernos.">
+          <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80" alt="Cocina integral">
+          <span class="work-overlay">
+                        <span class="work-tag">Cocinas</span>
+                        <span class="work-title">Cocina integral</span>
+                        <span class="work-cta"><i class="fa-solid fa-magnifying-glass-plus"></i> Ver</span>
+                    </span>
+        </button>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="col-6 col-lg-3 work-item" data-cat="closets">
+        <button class="work-card" type="button" data-bs-toggle="modal" data-bs-target="#workModal"
+                data-img="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1600&q=80"
+                data-title="Closet empotrado"
+                data-desc="Puertas corredizas, organización interior y opción LED.">
+          <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80" alt="Closet empotrado">
+          <span class="work-overlay">
+                        <span class="work-tag">Closets</span>
+                        <span class="work-title">Closet empotrado</span>
+                        <span class="work-cta"><i class="fa-solid fa-magnifying-glass-plus"></i> Ver</span>
+                    </span>
+        </button>
+      </div>
+
+      <!-- Item 4 -->
+      <div class="col-6 col-lg-3 work-item" data-cat="restauracion">
+        <button class="work-card" type="button" data-bs-toggle="modal" data-bs-target="#workModal"
+                data-img="https://images.unsplash.com/photo-1523413651479-597eb2da0ad6?auto=format&fit=crop&w=1600&q=80"
+                data-title="Restauración de mesa"
+                data-desc="Recuperación del acabado y refuerzo estructural con respeto al diseño original.">
+          <img src="https://images.unsplash.com/photo-1523413651479-597eb2da0ad6?auto=format&fit=crop&w=900&q=80" alt="Restauración de mesa">
+          <span class="work-overlay">
+                        <span class="work-tag">Restauración</span>
+                        <span class="work-title">Restauración</span>
+                        <span class="work-cta"><i class="fa-solid fa-magnifying-glass-plus"></i> Ver</span>
+                    </span>
+        </button>
+      </div>
+
+      <!-- Item 5 -->
+      <div class="col-12 col-lg-6 work-item" data-cat="muebles">
+        <button class="work-card work-card-wide" type="button" data-bs-toggle="modal" data-bs-target="#workModal"
+                data-img="https://oechsle.vteximg.com.br/arquivos/ids/14911657-1000-1000/image-0eaa0e4e1ad54c7b8eca957add0653b0.jpg?v=638282751613200000"
+                data-title="Mueble TV + panel"
+                data-desc="Solución completa: almacenamiento oculto, pasacables y acabado mate.">
+          <img src="https://oechsle.vteximg.com.br/arquivos/ids/14911657-1000-1000/image-0eaa0e4e1ad54c7b8eca957add0653b0.jpg?v=638282751613200000" alt="Mueble TV">
+          <span class="work-overlay">
+                        <span class="work-tag">Muebles</span>
+                        <span class="work-title">Mueble TV + panel</span>
+                        <span class="work-cta"><i class="fa-solid fa-magnifying-glass-plus"></i> Ver</span>
+                    </span>
+        </button>
+      </div>
+
+      <!-- Item 6 -->
+      <div class="col-6 col-lg-3 work-item" data-cat="cocinas">
+        <button class="work-card" type="button" data-bs-toggle="modal" data-bs-target="#workModal"
+                data-img="https://images.unsplash.com/photo-1565183928294-7063f23ce0f8?auto=format&fit=crop&w=1600&q=80"
+                data-title="Cocina minimal"
+                data-desc="Módulos altos/bajos, cierre suave y encimera integrada.">
+          <img src="https://images.unsplash.com/photo-1565183928294-7063f23ce0f8?auto=format&fit=crop&w=900&q=80" alt="Cocina minimal">
+          <span class="work-overlay">
+                        <span class="work-tag">Cocinas</span>
+                        <span class="work-title">Cocina minimal</span>
+                        <span class="work-cta"><i class="fa-solid fa-magnifying-glass-plus"></i> Ver</span>
+                    </span>
+        </button>
+      </div>
+
+      <!-- Item 7 -->
+      <div class="col-6 col-lg-3 work-item" data-cat="closets">
+        <button class="work-card" type="button" data-bs-toggle="modal" data-bs-target="#workModal"
+                data-img="https://oechsle.vteximg.com.br/arquivos/ids/23016889-1000-1000/2899058_1.jpg?v=638984924956870000"
+                data-title="Closet moderno"
+                data-desc="Organización inteligente con módulos y compartimentos a medida.">
+          <img src="https://oechsle.vteximg.com.br/arquivos/ids/23016889-1000-1000/2899058_1.jpg?v=638984924956870000" alt="Closet moderno">
+          <span class="work-overlay">
+                        <span class="work-tag">Closets</span>
+                        <span class="work-title">Closet moderno</span>
+                        <span class="work-cta"><i class="fa-solid fa-magnifying-glass-plus"></i> Ver</span>
+                    </span>
+        </button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- TESTIMONIOS -->
+<section id="testimonios" class="bg-white">
+  <div class="container">
+    <div class="text-center mb-4">
+      <h2 class="section-title">Opiniones de usuarios</h2>
+      <p class="section-subtitle">
+        Negocios que ya usan MarketOnline
+      </p>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="card card-soft">
+          <div class="card-body">
+            <p class="small">
+              “Ahora controlo todos mis pedidos sin errores. Me ahorra mucho tiempo.”
+            </p>
+            <strong>— Dueño de tienda</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card card-soft">
+          <div class="card-body">
+            <p class="small">
+              “El sistema es rápido y fácil de usar. Muy útil para mi negocio.”
+            </p>
+            <strong>— Emprendedor</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card card-soft">
+          <div class="card-body">
+            <p class="small">
+              “Puedo ver clientes, pedidos y productos en un solo lugar.”
+            </p>
+            <strong>— Administrador</strong>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- POR QUÉ ELEGIRNOS -->
+<section id="porque-elegirnos" class="section-why">
+  <div class="container">
+
+    <div class="text-center mb-5">
+      <h2 class="section-title">¿Por qué usar MarketOnline?</h2>
+      <p class="section-subtitle">
+        Una solución pensada para negocios modernos.
+      </p>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-md-3">
+        <div class="why-card">
+          <i class="fa-solid fa-bolt"></i>
+          <h6>Rápido</h6>
+          <p>Procesa pedidos en segundos.</p>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="why-card">
+          <i class="fa-solid fa-database"></i>
+          <h6>Centralizado</h6>
+          <p>Todo en una sola plataforma.</p>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="why-card">
+          <i class="fa-solid fa-shield-halved"></i>
+          <h6>Seguro</h6>
+          <p>Protección de datos y acceso controlado.</p>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="why-card">
+          <i class="fa-solid fa-chart-line"></i>
+          <h6>Escalable</h6>
+          <p>Crece junto a tu negocio.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="text-center mt-5">
+      <a routerLink="/productos" class="btn btn-main px-4">
+        <i class="fa-solid fa-store"></i> Explorar sistema
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<app-footer></app-footer>

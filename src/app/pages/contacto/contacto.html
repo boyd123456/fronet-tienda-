@@ -1,0 +1,186 @@
+<app-navbar></app-navbar>
+
+<!-- HERO -->
+<header class="contact-hero">
+  <div class="container">
+    <div class="hero-badge mb-3" data-aos="fade-down">
+      <i class="fa-solid fa-headset"></i>
+      <span>Soporte y atención al cliente</span>
+    </div>
+
+    <h1 class="hero-title mb-2" data-aos="fade-up">Contacto</h1>
+    <p class="lead hero-subtitle mb-4" data-aos="fade-up" data-aos-delay="100">
+      ¿Tienes dudas sobre tus pedidos, productos o tu cuenta?
+      Nuestro equipo está listo para ayudarte.
+    </p>
+
+    <div class="d-flex flex-wrap justify-content-center gap-2" data-aos="fade-up" data-aos-delay="200">
+      <a href="/" class="btn btn-soft-outline btn-outline-light d-inline-flex align-items-center gap-2">
+        <i class="fa-solid fa-house"></i> Inicio
+      </a>
+
+      <a class="btn btn-main" id="btnWhatsHero" target="_blank" rel="noopener">
+        <i class="fa-brands fa-whatsapp"></i> Soporte rápido
+      </a>
+    </div>
+  </div>
+
+  <div class="scroll-indicator d-none d-md-flex">
+    <span>Explorar</span>
+    <div class="scroll-indicator-dot"></div>
+  </div>
+</header>
+
+<!-- CONTACTO -->
+<section class="section-soft">
+  <div class="container">
+    <div class="row g-4 align-items-stretch">
+
+      <!-- INFO -->
+      <div class="col-lg-5" data-aos="fade-right">
+        <div class="glass-card h-100">
+          <h2 class="section-title mb-2">Centro de soporte</h2>
+          <p class="section-subtitle mb-3">
+            Contáctanos para resolver cualquier consulta sobre el sistema.
+          </p>
+
+          <ul class="contact-simple-list">
+            <li>
+              <i class="fa-solid fa-envelope text-primary"></i>
+              <div>
+                <strong>Email:</strong>
+                <span>soporte@marketonline.com</span>
+              </div>
+            </li>
+
+            <li>
+              <i class="fa-brands fa-whatsapp text-success"></i>
+              <div>
+                <strong>WhatsApp:</strong>
+                <span>+51 999 999 999</span>
+              </div>
+            </li>
+
+            <li>
+              <i class="fa-solid fa-clock text-warning"></i>
+              <div>
+                <strong>Horario:</strong>
+                <span>Lun–Sáb 9:00am – 6:00pm</span>
+              </div>
+            </li>
+          </ul>
+
+          <div class="divider my-3"></div>
+
+          <div class="small text-muted">
+            <i class="fa-solid fa-shield-halved"></i>
+            Atención rápida y seguimiento de solicitudes en línea.
+          </div>
+        </div>
+      </div>
+
+      <!-- FORM -->
+      <div class="col-lg-7" data-aos="fade-left">
+        <div class="form-shell">
+          <div class="form-head">
+            <div>
+              <h3 class="mb-1">Enviar consulta</h3>
+              <p class="small text-muted mb-0">
+                Completa el formulario y te responderemos lo antes posible.
+              </p>
+            </div>
+            <div class="step-chip">
+              <i class="fa-solid fa-list-check"></i> 1/1
+            </div>
+          </div>
+
+          <div class="row g-3">
+            <div class="col-12 col-lg-8 mx-auto">
+
+              <form id="contactForm" class="needs-validation" novalidate>
+
+                <div class="row g-3">
+
+                  <div class="col-12">
+                    <label class="form-label">Nombre</label>
+                    <input type="text" class="form-control" required>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-control" required>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label">Teléfono</label>
+                    <input type="tel" class="form-control" required>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label">Tipo de consulta</label>
+                    <select class="form-select" required>
+                      <option selected disabled>Selecciona</option>
+                      <option>Consulta de pedido</option>
+                      <option>Problema con producto</option>
+                      <option>Soporte técnico</option>
+                      <option>Otro</option>
+                    </select>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label">N° Pedido (opcional)</label>
+                    <input type="text" class="form-control" placeholder="Ej: 10025">
+                  </div>
+
+                  <div class="col-12">
+                    <label class="form-label">Mensaje</label>
+                    <textarea class="form-control" rows="5" required
+                      placeholder="Describe tu consulta o problema..."></textarea>
+                  </div>
+
+                  <div class="col-12 d-flex gap-2 flex-wrap">
+                    <button class="btn btn-main" type="submit">
+                      <i class="fa-solid fa-paper-plane"></i> Enviar
+                    </button>
+
+                    <button class="btn btn-outline-dark btn-soft-outline" type="button">
+                      <i class="fa-brands fa-whatsapp"></i> Enviar por WhatsApp
+                    </button>
+                  </div>
+
+                </div>
+              </form>
+
+              <div class="mini-note mt-3">
+                <i class="fa-solid fa-circle-info"></i>
+                Puedes incluir tu número de pedido para una atención más rápida.
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section>
+  <div class="container">
+    <div class="highlight-box text-center" data-aos="zoom-in">
+      <h3 class="mb-2">¿Necesitas ayuda con tu pedido?</h3>
+      <p class="section-subtitle mb-3">
+        Nuestro equipo está listo para asistirte en todo momento.
+      </p>
+      <a class="btn btn-main me-2 mb-2">
+        <i class="fa-brands fa-whatsapp"></i> Contactar soporte
+      </a>
+      <a href="/productos" class="btn btn-outline-dark btn-soft-outline mb-2">
+        <i class="fa-solid fa-receipt"></i> Ver pedidos
+      </a>
+    </div>
+  </div>
+</section>
+
+<app-footer></app-footer>

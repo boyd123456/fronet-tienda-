@@ -1,0 +1,219 @@
+<app-navbar></app-navbar>
+
+<!-- HERO -->
+<header class="hero-banner">
+  <div class="container">
+    <div class="hero-badge mb-3" data-aos="fade-down">
+      <i class="fa-solid fa-cart-shopping"></i>
+      <span>Gestión inteligente de ventas y pedidos</span>
+    </div>
+
+    <h1 class="hero-title mb-2" data-aos="fade-up">
+       Sistema de Gestión de Pedidos MarketOnline
+    </h1>
+    <p class="lead hero-subtitle mb-3" data-aos="fade-up" data-aos-delay="100">
+      Administra tus productos, clientes y pedidos de forma rápida,
+      segura y eficiente desde una sola plataforma.
+    </p>
+
+    <div data-aos="fade-up" data-aos-delay="200" class="d-flex flex-wrap justify-content-center gap-2">
+      <a href="/" class="btn btn-soft-outline btn-outline-light d-inline-flex align-items-center justify-content-center gap-2">
+        <i class="fa-solid fa-house"></i>
+        <span>Volver al inicio</span>
+      </a>
+
+      <a th:href="@{/cotizacion}" class="btn btn-main">
+        <i class="fa-solid fa-envelope"></i> Ver pedidos
+      </a>
+    </div>
+  </div>
+
+  <!-- Indicador "Explora" -->
+  <div class="scroll-indicator d-none d-md-flex">
+    <span>Explora</span>
+    <div class="scroll-indicator-dot"></div>
+  </div>
+</header>
+<!-- SERVICIOS PRINCIPALES -->
+<section>
+  <div class="container">
+    <div class="text-center mb-4" data-aos="fade-up">
+      <h2 class="section-title">Módulos del sistema</h2>
+      <p class="section-subtitle mb-3">
+        Gestiona todas las áreas clave de tu tienda online.
+      </p>
+
+      <div class="filter-chips" id="serviceChips">
+        <div class="chip active" data-target="all">
+          <i class="fa-solid fa-border-all"></i> Todos
+        </div>
+        <div class="chip" data-target="productos">
+          <i class="fa-solid fa-box"></i> Productos
+        </div>
+        <div class="chip" data-target="pedidos">
+          <i class="fa-solid fa-cart-shopping"></i> Pedidos
+        </div>
+        <div class="chip" data-target="clientes">
+          <i class="fa-solid fa-users"></i> Clientes
+        </div>
+      </div>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- PRODUCTOS -->
+      <div class="col-md-4" data-aos="fade-up" data-service="productos">
+        <div class="service-card">
+          <div class="icon-circle">
+            <i class="fa-solid fa-box"></i>
+          </div>
+          <h5>Gestión de Productos</h5>
+          <p class="small text-muted mb-2">
+            Administra el catálogo de productos, precios, stock y categorías.
+          </p>
+
+          <div class="mb-2">
+            <span class="service-tag">Inventario</span>
+            <span class="service-tag">Categorías</span>
+            <span class="service-tag">Precios</span>
+          </div>
+
+          <ul class="check-list mt-2 mb-2">
+            <li><i class="fa-solid fa-check"></i> Registro y edición de productos.</li>
+            <li><i class="fa-solid fa-check"></i> Control de stock en tiempo real.</li>
+            <li><i class="fa-solid fa-check"></i> Clasificación por categorías.</li>
+          </ul>
+
+          <button class="service-toggle" type="button">
+            Ver más <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="service-extra">
+            Permite mantener actualizado tu catálogo y evitar ventas sin stock,
+            mejorando la experiencia del cliente.
+          </div>
+        </div>
+      </div>
+
+      <!-- PEDIDOS -->
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100" data-service="pedidos">
+        <div class="service-card">
+          <div class="icon-circle">
+            <i class="fa-solid fa-cart-shopping"></i>
+          </div>
+          <h5>Gestión de Pedidos</h5>
+          <p class="small text-muted mb-2">
+            Registra, consulta y administra los pedidos realizados por los clientes.
+          </p>
+
+          <div class="mb-2">
+            <span class="service-tag">Registro</span>
+            <span class="service-tag">Seguimiento</span>
+            <span class="service-tag">Estados</span>
+          </div>
+
+          <ul class="check-list mt-2 mb-2">
+            <li><i class="fa-solid fa-check"></i> Creación de pedidos.</li>
+            <li><i class="fa-solid fa-check"></i> Control de estados (Pendiente, Enviado).</li>
+            <li><i class="fa-solid fa-check"></i> Detalle de productos por pedido.</li>
+          </ul>
+
+          <button class="service-toggle" type="button">
+            Ver más <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="service-extra">
+            Automatiza el flujo de ventas y mejora el control de entregas y procesos logísticos.
+          </div>
+        </div>
+      </div>
+
+      <!-- CLIENTES -->
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200" data-service="clientes">
+        <div class="service-card">
+          <div class="icon-circle">
+            <i class="fa-solid fa-users"></i>
+          </div>
+          <h5>Gestión de Clientes</h5>
+          <p class="small text-muted mb-2">
+            Administra la información de tus clientes y su historial de compras.
+          </p>
+
+          <div class="mb-2">
+            <span class="service-tag">Registro</span>
+            <span class="service-tag">Historial</span>
+            <span class="service-tag">Contacto</span>
+          </div>
+
+          <ul class="check-list mt-2 mb-2">
+            <li><i class="fa-solid fa-check"></i> Registro de clientes.</li>
+            <li><i class="fa-solid fa-check"></i> Historial de pedidos.</li>
+            <li><i class="fa-solid fa-check"></i> Gestión de datos de contacto.</li>
+          </ul>
+
+          <button class="service-toggle" type="button">
+            Ver más <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="service-extra">
+            Conoce mejor a tus clientes y mejora tus estrategias de ventas y fidelización.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CÓMO TRABAJAMOS -->
+<section class="bg-white">
+  <div class="container">
+    <div class="row g-4 align-items-center">
+      <div class="col-lg-6" data-aos="fade-right">
+        <h2 class="section-title">Nuestro flujo de trabajo</h2>
+        <p class="section-subtitle mb-3">
+          Un proceso claro para que sepas en todo momento en qué etapa está tu proyecto.
+        </p>
+
+        <div class="highlight-box mb-3">
+          <div class="pill mb-2">
+            <i class="fa-solid fa-ruler-combined"></i> Pasos del proyecto
+          </div>
+
+          <ol class="ps-3 mb-0 small">
+            <li class="mb-2">
+              <strong>Consulta inicial:</strong> Nos cuentas tu idea, medidas aproximadas y estilo.
+            </li>
+            <li class="mb-2">
+              <strong>Propuesta y cotización:</strong> Definimos diseño, materiales y cronograma.
+            </li>
+            <li class="mb-2">
+              <strong>Fabricación en taller:</strong> Corte, armado, lijado y acabados.
+            </li>
+            <li>
+              <strong>Entrega e instalación:</strong> Instalamos el proyecto y realizamos ajustes finos.
+            </li>
+          </ol>
+        </div>
+      </div>
+
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section>
+  <div class="container">
+    <div class="highlight-box text-center" data-aos="zoom-in">
+      <h3 class="mb-2">¿Listo para gestionar tu tienda?</h3>
+      <p class="section-subtitle mb-3">
+     Empieza a controlar tus ventas y pedidos con MarketOnline. </p>
+      <a href="/#contacto" class="btn btn-main me-2 mb-2">
+        <i class="fa-solid fa-envelope"></i> Ir al formulario de contacto
+      </a>
+      <a href="/productos" class="btn btn-outline-dark btn-soft-outline mb-2">
+        <i class="fa-solid fa-chair"></i> Ver catálogo de productos
+      </a>
+    </div>
+  </div>
+</section>
+
+<app-footer></app-footer>
